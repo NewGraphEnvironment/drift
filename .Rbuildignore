@@ -16,3 +16,5 @@
 ^vignettes/articles$
 ^\.git$
 ^research$
+^\.pre-commit-config\.yaml$
+^\.gitleaks\.toml$
