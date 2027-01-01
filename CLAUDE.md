@@ -171,7 +171,7 @@ Shape (read 2026-11-13): 14820 x 12120 at 10 m (EPSG:32609), 179.6M cells, 96.1%
 
 ### SRED cross-reference
 
-Tag PR bodies with `Relates to NewGraphEnvironment/sred-2025-2026#16` (the issue ref is year-stamped — update it each SRED year).
+The R&D cross-reference goes in PR bodies only. `/gh-pr-push` resolves the issue it names.
 
 ## Reference docs
 
